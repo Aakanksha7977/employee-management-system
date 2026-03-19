@@ -1,0 +1,155 @@
+/* Employee List Table Styles */
+.employee-list {
+  padding: 0;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.employees-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.employees-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.employees-table th {
+  padding: 1.2rem;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 0.85rem;
+}
+
+.employee-row {
+  border-bottom: 1px solid #e8eaf0;
+  transition: all 0.3s ease;
+}
+
+.employee-row:hover {
+  background: #f8f9ff;
+  box-shadow: inset 0 2px 8px rgba(102, 126, 234, 0.05);
+}
+
+.employees-table td {
+  padding: 1.2rem;
+  vertical-align: middle;
+}
+
+.employee-name {
+  text-align: left;
+}
+
+.name-link {
+  background: none;
+  border: none;
+  color: #667eea;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.name-link:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.employee-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.employee-position {
+  color: #555;
+  font-weight: 500;
+}
+
+.badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.employee-salary {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.employee-date {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  white-space: nowrap;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .employees-table th,
+  .employees-table td {
+    padding: 0.9rem 0.6rem;
+    font-size: 0.9rem;
+  }
+
+  .employees-table th {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .table-responsive {
+    overflow-x: auto;
+  }
+
+  .employees-table {
+    font-size: 0.85rem;
+  }
+
+  .employees-table th,
+  .employees-table td {
+    padding: 0.8rem 0.5rem;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .btn-sm {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .employees-table th:nth-child(n+6),
+  .employees-table td:nth-child(n+6) {
+    display: none;
+  }
+
+  .employees-table {
+    font-size: 0.8rem;
+  }
+
+  .employees-table th,
+  .employees-table td {
+    padding: 0.6rem 0.4rem;
+  }
+}
